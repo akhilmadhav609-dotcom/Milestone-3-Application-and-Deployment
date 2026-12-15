@@ -1,0 +1,14 @@
+{
+  "model_weights.pt": "c5827ef9aec2b40ab533235f77b1a355a26114482ef57ca98d7546a92377782d",
+  "training_normalisation.npz": "09788b78df7423b156a6818db69bb7d8c3b65081e53b41adc33d003a40cfb2d8",
+  "config.json": "b31da938783a55bef3d03064f0019cf71bd4fa6d22c1a781c47d144fb2f41cd6",
+  "labels.json": "3c727e6a3840430bcd01839681bb815494302761c93d94bab88ebddaa2e1ff41",
+  "notebook_parity.csv": "9efa2d316e93852922ea732c251d79b3ba034e7325bd78a6b6d0a50d16a745f9",
+  "parity_inputs/track_182.npy": "4fe447e39115372f3b634341e89d42f71e48379f3f7c6ee7fb25d055e68552b2",
+  "parity_inputs/track_602.npy": "4e3f528e040bf740753c0740a87b575ddfc3003a1d3ec64a0e4dc89869504a30",
+  "parity_inputs/track_777.npy": "d117a911cd2de63d99181483fe50151f5cbfee7fcb76a14b75d4494e24788aff",
+  "run_metadata.json": "5fc4f2c2932d85663d35bb92c6d6a455cfcc7c20e5e1a3ad979466d2ac1a8040",
+  "fine_tuning_comparison.csv": "6a4576b98662d072436cfd017201a2cceb954ede9c5621e222c95c2c0ff674cf",
+  "preliminary_validation_results.csv": "d99f6427c245a7d2d4927b5efbc1cf513df3c121b797054849aea0de5ff1f443",
+  "split_leakage_audit.csv": "2ce6a4e9bb9c267ae147c9961a89856c3d912840d3f1733fb9a7535d7b0d1d33"
+}

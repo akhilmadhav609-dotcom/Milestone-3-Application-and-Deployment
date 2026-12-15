@@ -1,0 +1,18 @@
+{
+  "dataset": "minhqng/fma-small",
+  "revision": "b9ea60cf55d6135139db543758ac1fb17354644f",
+  "seed": 42,
+  "genres": [
+    "Electronic",
+    "Experimental",
+    "Folk",
+    "Hip-Hop",
+    "Instrumental",
+    "International",
+    "Pop",
+    "Rock"
+  ],
+  "selected_configuration": "B_finetune_light",
+  "validation_tracks": 1277,
+  "test_evaluated": false
+}

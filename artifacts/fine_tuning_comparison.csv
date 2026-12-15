@@ -1,0 +1,4 @@
+configuration,learning_rate,weight_decay,frequency_mask_max,time_mask_max,epochs_run,best_epoch,validation_accuracy,validation_macro_f1,checkpoint
+B_finetune_light,0.0003,0.0001,4,6,5,2,0.5121378230227095,0.5093737826535303,fma_milestone_outputs/B_finetune_light.pt
+C_finetune_stronger,0.0001,0.001,8,12,5,4,0.5003915426781519,0.49368486659510435,fma_milestone_outputs/C_finetune_stronger.pt
+A_initial,0.001,0.0001,4,6,8,8,0.49334377447141736,0.4865174315436229,fma_milestone_outputs/A_initial.pt
